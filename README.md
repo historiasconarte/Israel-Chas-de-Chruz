@@ -1,1 +1,2 @@
 # Israel-Chas-de-Chruz
+Desde joven abrazó el período de “Chas de Cruz”, que se popularizó. Durante muchos años logró configurar una personalidad cuyas características pueden considerarse singulares en todo sentido, puesto que, desde los simples comentarios cinematográficos hasta la crítica que practicó con particular estilo, y en publicaciones especializadas como El Heraldo del Cinematografista, fundado en 1930, un semanario con información dedicada al gremio y a la industria, cada instancia en la cual participó llevaba el sello de sus peculiares inquietudes en la materia.
